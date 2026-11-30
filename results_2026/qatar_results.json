@@ -1,0 +1,167 @@
+{
+    "round": "ROUND 23",
+    "country": "QATAR",
+    "slug": "qatar",
+    "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+    "scraped_at": "2026-11-30T00:09:31.043297",
+    "results": [
+        {
+            "pos": "1",
+            "no": "12",
+            "laps": "57",
+            "time": "1:23:58.209",
+            "points": 25
+        },
+        {
+            "pos": "2",
+            "no": "63",
+            "laps": "57",
+            "time": "+31.476s",
+            "points": 18
+        },
+        {
+            "pos": "3",
+            "no": "81",
+            "laps": "57",
+            "time": "+33.017s",
+            "points": 15
+        },
+        {
+            "pos": "4",
+            "no": "3",
+            "laps": "57",
+            "time": "+34.254s",
+            "points": 12
+        },
+        {
+            "pos": "5",
+            "no": "1",
+            "laps": "57",
+            "time": "+39.131s",
+            "points": 10
+        },
+        {
+            "pos": "6",
+            "no": "44",
+            "laps": "57",
+            "time": "+57.518s",
+            "points": 8
+        },
+        {
+            "pos": "7",
+            "no": "16",
+            "laps": "57",
+            "time": "+58.001s",
+            "points": 6
+        },
+        {
+            "pos": "8",
+            "no": "6",
+            "laps": "57",
+            "time": "+59.323s",
+            "points": 4
+        },
+        {
+            "pos": "9",
+            "no": "30",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 2
+        },
+        {
+            "pos": "10",
+            "no": "5",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 1
+        },
+        {
+            "pos": "11",
+            "no": "87",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "12",
+            "no": "27",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "13",
+            "no": "43",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "14",
+            "no": "10",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "15",
+            "no": "55",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "16",
+            "no": "51",
+            "laps": "56",
+            "time": "+1 lap",
+            "points": 0
+        },
+        {
+            "pos": "17",
+            "no": "23",
+            "laps": "55",
+            "time": "+2 laps",
+            "points": 0
+        },
+        {
+            "pos": "18",
+            "no": "11",
+            "laps": "55",
+            "time": "+2 laps",
+            "points": 0
+        },
+        {
+            "pos": "19",
+            "no": "77",
+            "laps": "54",
+            "time": "+3 laps",
+            "points": 0
+        },
+        {
+            "pos": "NC",
+            "no": "14",
+            "laps": "34",
+            "time": "DNF",
+            "points": 0
+        },
+        {
+            "pos": "NC",
+            "no": "18",
+            "laps": "25",
+            "time": "DNF",
+            "points": 0
+        },
+        {
+            "pos": "NC",
+            "no": "41",
+            "laps": "12",
+            "time": "DNF",
+            "points": 0
+        }
+    ],
+    "polePosition": {
+        "no": "63",
+        "time": "1:21.695"
+    }
+}
